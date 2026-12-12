@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>قاف کافه</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+    .card {
+      max-width: 420px;
+      width: 100%;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 18px;
+      padding: 40px 30px;
+    }
+    h1 { font-size: 34px; margin-bottom: 10px; color: #ffd166; }
+    p { font-size: 16px; line-height: 1.8; color: #e0e0e0; margin-bottom: 24px; }
+    .btn {
+      display: inline-block;
+      background: #ffd166;
+      color: #1a1a2e;
+      font-weight: bold;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+    }
+    .footer { margin-top: 28px; font-size: 13px; color: #999; }
+  </style>
+</head>
+<body>
+
+    <b>☕ قاف کافه</b>
+    به کافه‌ی ما خوش آمدی. یک فنجان قهوه بردار و با ما همراه شو.
+
+    <a class="btn" href="https://t.me/Kvnhvd" target="_blank">عضویت در کانال</a>
+    Ghaf Kafe • همه‌ی حقوق محفوظ است
+
+</body>
+</html>
